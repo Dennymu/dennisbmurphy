@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f9d199;
+  --foreground: #364153;
+  --mantine-primary-color-filled: #f29898;
+  --mantine-primary-color-filled-hover: #da8989;
+  --radio-color: #f29898;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-wedding-hover: #f29898;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.shadow-content {
+  box-shadow: 0 0px 10px 8px rgb(255 255 255 / 1);
+}
+
+.wedding-border {
+  border-bottom: 30px solid #ffffff;
+  border-image: url("/wedding/lineofleaves-pink.png") 450 repeat;
+}
+
+.bg-video {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  top: 0;
+  max-width: 400%;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: 0;
+}
+
+.my-masonry-grid {
+  display: -webkit-box; /* Not needed if autoprefixing */
+  display: -ms-flexbox; /* Not needed if autoprefixing */
+  display: flex;
+  margin-left: 0; /* gutter size offset */
+  width: auto;
+}
+.my-masonry-grid_column {
+  padding-left: 5px; /* gutter size */
+  padding-right: 5px;
+  background-clip: padding-box;
+}
+
+/* Style your items */
+.my-masonry-grid_column > div {
+  /* change div to reference your elements you put in <Masonry> */
+  background: #fff;
+  margin-bottom: 5px;
+}
+
+.modal-max-height {
+  max-height: calc(100vh - 15dvh);
+}
+
+.left-right-arrows {
+  top: calc(50% - 25px);
+}
+
+@media screen and (min-width: 375px) {
+  .bg-video {
+    max-width: 400%;
+  }
+}
+
+@media screen and (min-width: 450px) {
+  .bg-video {
+    max-width: 375%;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  .bg-video {
+    max-width: 315%;
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .bg-video {
+    max-width: 300%;
+  }
+}
+
+@media screen and (min-width: 850px) {
+  .bg-video {
+    max-width: 275%;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .bg-video {
+    max-width: 250%;
+  }
+}
+
+@media screen and (min-width: 1100px) {
+  .bg-video {
+    max-width: 225%;
+  }
+}
+
+@media screen and (min-width: 1215px) {
+  .bg-video {
+    max-width: 100%;
+  }
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  width: 50px;
+  aspect-ratio: 1;
+  color: #f29898;
+  background:
+    radial-gradient(circle at 60% 65%, currentColor 62%, #0000 65%) top left,
+    radial-gradient(circle at 40% 65%, currentColor 62%, #0000 65%) top right,
+    linear-gradient(to bottom left, currentColor 42%, #0000 43%) bottom left,
+    linear-gradient(to bottom right, currentColor 42%, #0000 43%) bottom right;
+  background-size: 50% 50%;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.loader:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  opacity: 0.4;
+  animation: l3 1s infinite;
+}
+@keyframes l3 {
+  to {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
